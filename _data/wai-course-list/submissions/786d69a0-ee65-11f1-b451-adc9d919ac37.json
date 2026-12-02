@@ -1,0 +1,82 @@
+{
+  "accessibility_support": [
+    "general-accessibility-material-ahead-of-time",
+    "digital-accessibility-caption-audio",
+    "digital-accessibility-text-and-visuals-can-be-resized",
+    "digital-accessibility-sufficient-contrast",
+    "digital-accessibility-motions-or-animations",
+    "digital-accessibility-description-of-visual-information",
+    "digital-accessibility-all-content-meets-wcag"
+  ],
+  "accessibility_support_other": "",
+  "audience": [
+    "audience_content_author",
+    "audience_designer",
+    "audience_developer",
+    "audience_manager",
+    "audience_tester",
+    "audience_general"
+  ],
+  "check_correct_info": "on",
+  "check_publish_info": "on",
+  "check_scope_info": "on",
+  "comments": "",
+  "content_update": "2026-12-02",
+  "cost": "on",
+  "country": [
+    "br"
+  ],
+  "description": "56-hour practical training in digital accessibility and inclusive UX using the CADUX framework. Learn to apply WCAG 2.2 and Brazilian standard NBR 17225:2025, conduct screen reader testing, run audits, prioritize fixes on collaborative boards, and design accessible interfaces from diagnosis to delivery.",
+  "end_date": "",
+  "form_name": "submission",
+  "form_version": "1",
+  "format": "format_online",
+  "language": [
+    "pt-BR"
+  ],
+  "learning": [
+    "learning_unscheduled"
+  ],
+  "length": "56 hours",
+  "level": "level_basic",
+  "platforms": "CADUX Platform",
+  "prerequisites": [
+    "none",
+    "Basic familiarity with digital products, design, or web development"
+  ],
+  "provider": "LeFul Design House",
+  "repository": "wai-course-list",
+  "reviews": "",
+  "start_date": "2026-01-11",
+  "submission_date": "2026-12-02T15:31:40.474Z",
+  "submission_ref": "786d69a0-ee65-11f1-b451-adc9d919ac37",
+  "submitter_email": "renanbinda1@gmail.com",
+  "submitter_name": "Renan de Paula Binda, Dr.",
+  "title": "User Experience and Accessibility in Practice with CADUX",
+  "topics": [
+    "Digital accessibility fundamentals",
+    "WCAG 2.2",
+    "Brazilian accessibility standard NBR 17225:2025",
+    "Inclusive UX and user research with people with disabilities",
+    "Assistive technologies and screen reader testing (NVDA, VoiceOver)",
+    "Accessibility auditing and compliance reporting",
+    "Inclusive design systems and agile workflows"
+  ],
+  "type_registration": [
+    "type_registration_individual",
+    "type_registration_organization"
+  ],
+  "type_resource": "type_training",
+  "type_resource_new": "",
+  "wai_curricula": [
+    "foundation_modules2",
+    "foundation_modules3",
+    "foundation_modules4",
+    "foundation_modules5",
+    "designer_modules1",
+    "designer_modules2",
+    "designer_modules3",
+    "content_author_modules1"
+  ],
+  "website": "https://cadux.leful.com.br/curso"
+}
