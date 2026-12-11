@@ -1,0 +1,90 @@
+{
+  "accessibility_support": [
+    "general-accessibility-material-ahead-of-time",
+    "general-accessibility-pre-check-available",
+    "digital-accessibility-caption-audio",
+    "digital-accessibility-text-and-visuals-can-be-resized",
+    "digital-accessibility-sufficient-contrast",
+    "digital-accessibility-motions-or-animations",
+    "digital-accessibility-description-of-visual-information",
+    "digital-accessibility-all-content-meets-wcag"
+  ],
+  "accessibility_support_other": "",
+  "audience": [
+    "audience_designer",
+    "audience_developer",
+    "audience_manager",
+    "audience_tester",
+    "audience_general"
+  ],
+  "check_correct_info": "on",
+  "check_publish_info": "on",
+  "check_scope_info": "on",
+  "comments": "This course has previously been advertised on the W3C courses website under different names.\r\nMicro-credential in the Specialisation in Digital Accessibility from the University of Lleida\r\nHowever, it now carries up to 15 ECTS credits and includes the module on accessible digital documents (Word and PDF).\r\nThis course offers 3 ECTS micro-credentials which can be completed entirely independently.\r\nMore info:\r\nhttps://aprendeaccesibilidad.udl.cat/index.html#encuentra-curso",
+  "content_update": "2026-12-04",
+  "cost": "cost_reduced_for_some",
+  "country": [
+    "es"
+  ],
+  "description": "The course aims to train participants in the fundamentals, design, development and evaluation of accessible web content to meet the requirements of the EAA (European Accessibility Act), the EN 301 549 standard ‘Accessibility requirements for ICT products and services’ and the WCAG 2.2 guidelines.\r\nIt also covers accessible digital documents such as ",
+  "end_date": "2027-06-02",
+  "form_name": "submission",
+  "form_version": "1",
+  "format": "format_online",
+  "language": [
+    "es"
+  ],
+  "learning": [
+    "learning_scheduled",
+    "learning_unscheduled"
+  ],
+  "length": "4 months",
+  "level": "level_intermediate",
+  "platforms": "Sakai",
+  "prerequisites": [
+    ""
+  ],
+  "provider": "Universitat de Lleida",
+  "repository": "wai-course-list",
+  "reviews": "https://accessibilitas.es/2026/12/especialista-universitario-en-accesibilidad-digital-2/",
+  "start_date": "2027-01-07",
+  "submission_date": "2026-12-11T17:21:51.063Z",
+  "submission_ref": "5a5cd760-f587-11f1-b8cd-236748d1c922",
+  "submitter_email": "afra.pascual@udl.cat",
+  "submitter_name": "Afra Pascual Almenara",
+  "title": "Especialista Universitario en Accesibilidad Digital",
+  "topics": [
+    "Accessibility policy and regulations",
+    "Use of technology by people with disabilities",
+    "Inclusive design and web development",
+    "web accessibility assessment",
+    "Accessible documents"
+  ],
+  "type_registration": [
+    "type_registration_individual",
+    "type_registration_organization"
+  ],
+  "type_resource": "type_training",
+  "type_resource_new": "",
+  "wai_curricula": [
+    "foundation_modules1",
+    "foundation_modules2",
+    "foundation_modules4",
+    "foundation_modules5",
+    "developer_modules1",
+    "developer_modules2",
+    "developer_modules3",
+    "developer_modules4",
+    "developer_modules5",
+    "developer_modules6",
+    "developer_modules7",
+    "designer_modules1",
+    "designer_modules2",
+    "designer_modules3",
+    "designer_modules4",
+    "designer_modules5",
+    "designer_modules6",
+    "designer_modules7"
+  ],
+  "website": "https://aprendeaccesibilidad.udl.cat/"
+}
