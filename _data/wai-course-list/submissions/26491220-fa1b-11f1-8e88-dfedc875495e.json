@@ -1,0 +1,62 @@
+{
+  "accessibility_support": [
+    "digital-accessibility-caption-audio",
+    "digital-accessibility-text-and-visuals-can-be-resized",
+    "digital-accessibility-sufficient-contrast",
+    "digital-accessibility-description-of-visual-information"
+  ],
+  "accessibility_support_other": "",
+  "audience": [
+    "audience_content_author",
+    "audience_developer",
+    "audience_tester"
+  ],
+  "check_correct_info": "on",
+  "check_publish_info": "on",
+  "check_scope_info": "on",
+  "comments": "Level 6 of a 7-level programme. Levels 1-3 are free; levels 4-7 are paid, with free access codes for partner universities and vocational schools. Available in Spanish, Catalan and Basque. Certificates can be verified online and are timestamped on the Bitcoin blockchain (OpenTimestamps).",
+  "content_update": "2026-12-17",
+  "cost": "cost_reduced_for_some",
+  "country": [
+    "es"
+  ],
+  "description": "Online specialist course: accessible PDF and PDF/UA, office documents, native and hybrid mobile apps and their evaluation under EN 301 549, advanced multimedia, cognitive accessibility, easy-to-read and AI with human oversight. Practical exercises and a certification exam.",
+  "end_date": "",
+  "form_name": "submission",
+  "form_version": "1",
+  "format": "format_online",
+  "language": [
+    "es",
+    "ca",
+    "eu"
+  ],
+  "learning": [
+    "learning_unscheduled"
+  ],
+  "length": "About 14 hours",
+  "level": "level_advanced",
+  "platforms": "Web browser",
+  "prerequisites": [
+    "ADDAW level 5 certificate"
+  ],
+  "provider": "ADDAW (Asociación para la Defensa del Derecho a la Accesibilidad Web)",
+  "repository": "wai-course-list",
+  "reviews": "",
+  "start_date": "2026-10-22",
+  "submission_date": "2026-12-17T13:09:53.858Z",
+  "submission_ref": "26491220-fa1b-11f1-8e88-dfedc875495e",
+  "submitter_email": "david@addaw.org",
+  "submitter_name": "David Prieto González",
+  "title": "ADDAW Nivel 6: Especialista: documentos, apps móviles y multimedia (ADDAW Level 6: Specialist: documents, mobile apps and multimedia)",
+  "topics": [
+    "Accessible documents and PDF/UA",
+    "Mobile accessibility",
+    "Cognitive accessibility"
+  ],
+  "type_registration": [
+    "type_registration_individual"
+  ],
+  "type_resource": "type_certification",
+  "type_resource_new": "",
+  "website": "https://addaw.org/es/certificaciones/nivel/nivel-6-especialista"
+}
