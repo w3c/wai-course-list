@@ -1,0 +1,67 @@
+{
+  "accessibility_support": [
+    "general-accessibility-pre-check-available",
+    "digital-accessibility-text-and-visuals-can-be-resized",
+    "digital-accessibility-sufficient-contrast",
+    "digital-accessibility-all-content-meets-wcag",
+    "non-digital-accessibility-text-and-visuals-big-enough",
+    "non-digital-accessibility-sufficient-contrast",
+    "non-digital-accessibility-description-of-visual-information"
+  ],
+  "accessibility_support_other": "For accessibility accommodations or questions, contact training@anthro-tech.com.",
+  "audience": [
+    "audience_content_author",
+    "audience_tester",
+    "audience_other"
+  ],
+  "check_correct_info": "on",
+  "check_publish_info": "on",
+  "check_scope_info": "on",
+  "comments": "",
+  "content_update": "2026-10-01",
+  "cost": "cost_paid",
+  "country": [
+    "us"
+  ],
+  "description": "A hands-on workshop for government professionals nationwide. Learn to test and repair inaccessible PDFs using Adobe Acrobat Pro, correct tags and reading order, fix tables and form fields, and validate accessibility improvements against WCAG and Section 508 standards. Certificate included.",
+  "end_date": "2027-01-21",
+  "form_name": "submission",
+  "form_version": "1",
+  "format": "format_online",
+  "language": [
+    "en"
+  ],
+  "learning": [
+    "learning_scheduled"
+  ],
+  "length": "4 hours",
+  "level": "level_basic",
+  "platforms": [
+    "Zoom",
+    ""
+  ],
+  "prerequisites": [
+    "Adobe Acrobat Pro DC and a reliable internet connection"
+  ],
+  "provider": "Anthro-Tech",
+  "repository": "wai-course-list",
+  "reviews": "",
+  "start_date": "2027-01-21",
+  "submission_date": "2026-12-23T14:07:54.000Z",
+  "submission_ref": "3f171900-feda-11f1-9ebb-9b910a486cac",
+  "submitter_email": "briannamoyer@anthro-tech.com",
+  "submitter_name": "Brianna Moyer",
+  "title": "Remediation Workshop for Government: Fixing Inaccessible PDFs",
+  "topics": [
+    "PDF accessibility and remediation",
+    "Accessible documents",
+    "Accessibility testing and evaluation",
+    "WCAG and Section 508 compliance"
+  ],
+  "type_registration": [
+    "type_registration_individual"
+  ],
+  "type_resource": "type_training",
+  "type_resource_new": "",
+  "website": "https://anthro-tech.com/ideas-and-insights/remediation-workshop-fixing-inaccessible-pdfs-training-jan-2027"
+}
