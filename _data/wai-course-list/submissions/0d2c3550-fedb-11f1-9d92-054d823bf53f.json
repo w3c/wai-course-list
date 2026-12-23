@@ -1,0 +1,75 @@
+{
+  "accessibility_support": [
+    "digital-accessibility-text-and-visuals-can-be-resized",
+    "digital-accessibility-sufficient-contrast",
+    "digital-accessibility-motions-or-animations",
+    "digital-accessibility-description-of-visual-information",
+    "digital-accessibility-all-content-meets-wcag",
+    "non-digital-accessibility-text-and-visuals-big-enough",
+    "non-digital-accessibility-sufficient-contrast"
+  ],
+  "accessibility_support_other": "For accessibility accommodations or questions, contact training@anthro-tech.com.",
+  "audience": [
+    "audience_content_author",
+    "audience_designer",
+    "audience_developer",
+    "audience_manager",
+    "audience_tester"
+  ],
+  "check_correct_info": "on",
+  "check_publish_info": "on",
+  "check_scope_info": "on",
+  "comments": "",
+  "content_update": "2026-10-01",
+  "cost": "cost_paid",
+  "country": [
+    "us"
+  ],
+  "description": "A live, 8-hour training for government professionals nationwide. Learn to identify web accessibility barriers, improve content and interactions, combine manual and automated testing, and apply WCAG and Section 508 standards in everyday work. Hands-on exercises and a certificate are included.",
+  "end_date": "2027-02-10",
+  "form_name": "submission",
+  "form_version": "1",
+  "format": "format_online",
+  "language": [
+    "en"
+  ],
+  "learning": [
+    "learning_scheduled"
+  ],
+  "length": "8 hours",
+  "level": "level_basic",
+  "platforms": "Zoom",
+  "prerequisites": [
+    "Computer with a modern web browser and reliable internet connection"
+  ],
+  "provider": "Anthro-Tech",
+  "repository": "wai-course-list",
+  "reviews": "",
+  "start_date": "2027-02-09",
+  "submission_date": "2026-12-23T14:13:39.750Z",
+  "submission_ref": "0d2c3550-fedb-11f1-9d92-054d823bf53f",
+  "submitter_email": "briannamoyer@anthro-tech.com",
+  "submitter_name": "Brianna Moyer",
+  "title": "Web Accessibility Training for Government",
+  "topics": [
+    "Web accessibility fundamentals",
+    "WCAG and Section 508 compliance",
+    "Assistive technology",
+    "Accessible web content",
+    "Accessibility testing and evaluation",
+    "Inclusive design",
+    "Keyboard accessibility"
+  ],
+  "type_registration": [
+    "type_registration_individual"
+  ],
+  "type_resource": "type_training",
+  "type_resource_new": "",
+  "wai_curricula": [
+    "foundation_modules1",
+    "foundation_modules2",
+    "foundation_modules4",
+    "foundation_modules5"
+  ],
+  "website": "https://anthro-tech.com/ideas-and-insights/web-accessibility-training-feb-2027"
+}
