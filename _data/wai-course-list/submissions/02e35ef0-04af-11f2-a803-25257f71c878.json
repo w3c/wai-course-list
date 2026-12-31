@@ -1,0 +1,57 @@
+{
+  "accessibility_support_other": "",
+  "audience": [
+    "audience_other"
+  ],
+  "check_correct_info": "on",
+  "check_publish_info": "on",
+  "check_scope_info": "on",
+  "comments": "",
+  "content_update": "2026-12-30",
+  "cost": "cost_free",
+  "country": [
+    "us"
+  ],
+  "description": "Helpful with creating content all can utilize.",
+  "end_date": "2027-01-01",
+  "form_name": "submission",
+  "form_version": "1",
+  "format": "format_face_to_face",
+  "language": [
+    "en"
+  ],
+  "learning": [
+    "learning_scheduled",
+    "learning_unscheduled"
+  ],
+  "length": "",
+  "level": "level_basic",
+  "platforms": "",
+  "prerequisites": [
+    ""
+  ],
+  "provider": "DEQ",
+  "repository": "wai-course-list",
+  "reviews": "https://wd5-media.myworkdaycdn.com/scorm/ScormEngineInterface/defaultui/player/modern.html?configuration=EngineTenantName%7Coregon%21IsExit%7Cfalse&preventRightClick=false&cc=en_US&ieCompatibilityMode=none&cache=2017.1.70.1499&playerConfUrl=https%3A%2F%2Fwd5-media.myworkdaycdn.com%2Fscorm%2FScormEngineInterface%2FPlayerConfiguration.jsp&package=ApiCourseId%7C0cb2153518401001b5b9c06974ea0000%21VersionId%7C0&registration=ApiRegistrationId%7C30ad3149e9dd90040d449444b40c0000%21InstanceId%7C0&tracking=true&forceReview=false&RedirectOnExitUrl=https%3A%2F%2Fwd5.myworkday.com%2Foregon%2Flearning%2Fcourse%2F6de9b4ff8234100159a88671b02b0000%2Flesson%2Feaa45a26960a1001aac1b666c9c10002%3Ftype%3D9882927d138b100019b928e75843018d",
+  "start_date": "2026-12-30",
+  "submission_date": "2026-12-31T00:13:31.615Z",
+  "submission_ref": "02e35ef0-04af-11f2-a803-25257f71c878",
+  "submitter_email": "andrew.forbes@deq.oregon.gov",
+  "submitter_name": "Andrew  Forbes",
+  "title": "nrs3",
+  "topics": [
+    "inclusive design"
+  ],
+  "type_registration": [
+    "type_registration_organization"
+  ],
+  "type_resource": "type_training",
+  "type_resource_new": "",
+  "wai_curricula": [
+    "foundation_modules1",
+    "developer_modules1",
+    "designer_modules1",
+    "content_author_modules1"
+  ],
+  "website": "https://wd5-media.myworkdaycdn.com/scorm/ScormEngineInterface/defaultui/player/modern.html?configuration=EngineTenantName%7Coregon%21IsExit%7Cfalse&preventRightClick=false&cc=en_US&ieCompatibilityMode=none&cache=2017.1.70.1499&playerConfUrl=https%3A%2F%2Fwd5-media.myworkdaycdn.com%2Fscorm%2FScormEngineInterface%2FPlayerConfiguration.jsp&package=ApiCourseId%7C0cb2153518401001b5b9c06974ea0000%21VersionId%7C0&registration=ApiRegistrationId%7C30ad3149e9dd90040d449444b40c0000%21InstanceId%7C0&tracking=true&forceReview=false&RedirectOnExitUrl=https%3A%2F%2Fwd5.myworkday.com%2Foregon%2Flearning%2Fcourse%2F6de9b4ff8234100159a88671b02b0000%2Flesson%2Feaa45a26960a1001aac1b666c9c10002%3Ftype%3D9882927d138b100019b928e75843018d"
+}
