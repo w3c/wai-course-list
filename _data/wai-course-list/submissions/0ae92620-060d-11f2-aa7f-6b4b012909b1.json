@@ -1,0 +1,51 @@
+{
+  "accessibility_support_other": "",
+  "audience": [
+    "audience_designer",
+    "audience_developer"
+  ],
+  "check_correct_info": "on",
+  "check_publish_info": "on",
+  "check_scope_info": "on",
+  "comments": "",
+  "content_update": "2027-01-01",
+  "cost": "cost_free",
+  "country": [
+    "in"
+  ],
+  "description": "Free, self-paced course on designing websites that are calm, predictable and literal for autistic people. Covers motion, sound, color, clear wording, settings and research with autistic people. Includes 24 exercises, with sources for each rule.",
+  "end_date": "",
+  "form_name": "submission",
+  "form_version": "1",
+  "format": "format_online",
+  "language": [
+    "en"
+  ],
+  "learning": [
+    "learning_unscheduled"
+  ],
+  "length": "12 to 15 hours",
+  "level": "level_intermediate",
+  "platforms": "",
+  "prerequisites": [
+    ""
+  ],
+  "provider": "TutorialSavvy",
+  "repository": "wai-course-list",
+  "reviews": "",
+  "start_date": "2026-12-28",
+  "submission_date": "2027-01-01T17:59:08.930Z",
+  "submission_ref": "0ae92620-060d-11f2-aa7f-6b4b012909b1",
+  "submitter_email": "sandeepateltech@gmail.com",
+  "submitter_name": "Sandeep Kumar Patel",
+  "title": "No Surprises: Autism-Friendly Web Design",
+  "topics": [
+    "Cognitive accessibility and inclusive design for autistic people"
+  ],
+  "type_registration": [
+    "type_registration_individual"
+  ],
+  "type_resource": "type_training",
+  "type_resource_new": "",
+  "website": "https://tutorialsavvy.com/courses/autism-friendly-design/"
+}
